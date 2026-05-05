@@ -1,7 +1,7 @@
 # Copyright (C) 2007-2019 SWGEmu
 # See file COPYING for copying conditions.
 
-IDLC = bin/idlc
+IDLC = idlc
 
 INSTALL_PATH = /usr/local/engine3
 
@@ -134,4 +134,3 @@ install-cmake: build-cmake
 clean-cmake: recompile-idlc
 	cd $(BUILD_PATH) && ${MAKE} clean
 #	cd $(BUILD_PATH)32 && make clean
-
