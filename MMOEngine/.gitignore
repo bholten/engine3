@@ -1,4 +1,28 @@
+# Build output (build/cmake/ is source — don't ignore that)
+build/unix/
+build/unix32/
+build/win32/
+build/ninja/
+
+# Tooling outputs
 compile_commands.json
 tags
 bin/testsuite3
-build/unix/*
+
+# IDE / editor state
+.cdtproject
+.cproject
+.project
+.settings/
+.idea/
+.externalToolBuilders/
+.clang_complete
+.vscode/
+*.swp
+*~
+
+# Stray autotools artifacts (in case anyone runs autoreconf)
+autom4te.cache/
+config.log
+config.status
+stamp-h1

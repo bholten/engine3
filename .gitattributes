@@ -810,3 +810,22 @@ MMOEngine/src/testsuite3/tests/stmtest.h -text
 MMOEngine/src/testsuite3/tests/timeserialize.h -text
 MMOEngine/src/testsuite3/tests/udptest.h -text
 MMOEngine/src/testsuite3/tests/weakreftest.h -text
+
+# IDL-generated stubs — collapse in GitHub diffs and exclude from language stats.
+# For each Foo.idl, idlc emits Foo.h and Foo.cpp; FooImplementation.cpp is hand-written.
+MMOEngine/src/engine/core/ManagedObject.h          linguist-generated=true
+MMOEngine/src/engine/core/ManagedObject.cpp        linguist-generated=true
+MMOEngine/src/engine/core/ManagedService.h         linguist-generated=true
+MMOEngine/src/engine/core/ManagedService.cpp       linguist-generated=true
+MMOEngine/src/engine/core/util/ManagedVector.h     linguist-generated=true
+MMOEngine/src/engine/core/util/ManagedVector.cpp   linguist-generated=true
+MMOEngine/src/engine/util/Observer.h               linguist-generated=true
+MMOEngine/src/engine/util/Observer.cpp             linguist-generated=true
+MMOEngine/src/engine/util/Observable.h             linguist-generated=true
+MMOEngine/src/engine/util/Observable.cpp           linguist-generated=true
+MMOEngine/src/engine/util/Facade.h                 linguist-generated=true
+MMOEngine/src/engine/util/Facade.cpp               linguist-generated=true
+MMOEngine/src/testsuite3/tests/TestIDLClass.h      linguist-generated=true
+MMOEngine/src/testsuite3/tests/TestIDLClass.cpp    linguist-generated=true
+MMOEngine/src/testsuite3/tests/TestNoOrbClass.h    linguist-generated=true
+MMOEngine/src/testsuite3/tests/TestNoOrbClass.cpp  linguist-generated=true
